@@ -18,7 +18,7 @@
 
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...
 
-* 🎯 **Current Focus:** Building **web applications** with **Java**, **JavaScript** and **TypeScript**.
+*  **Current Focus:** Building **web applications** with **Java**, **JavaScript** and **TypeScript**.
 
 <div align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
@@ -26,7 +26,7 @@
 
 <br>
 
-### 🚀 Tech Universe
+###  Tech Universe
 <div align="center">
   <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/java.svg" width="50" alt="Java"/>
   <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/c-sharp.svg" width="50" alt="C#"/>
@@ -43,7 +43,7 @@
 
 <br>
 
-### 🔧 My Stack & Tools
+###  My Stack & Tools
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/git.svg" width="50" alt="Git"/>
@@ -51,13 +51,12 @@
   <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/vscode.svg" width="50" alt="VS Code"/>
   <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/docker.svg" width="50" alt="Docker"/>
   <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/npm.svg" width="50" alt="npm"/>
-  <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/postman.svg" width="50" alt="Postman"/>
   <img src="https://raw.githubusercontent.com/MingDuc1905/MingDuc1905/main/assets/icons/figma.svg" width="50" alt="Figma"/>
 </div>
 
 <br>
 
-### 📊 GitHub Activity Graph
+###  GitHub Activity Graph
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MingDuc1905&theme=dracula&hide_border=true&area=true" alt="GitHub Activity Graph"/>
